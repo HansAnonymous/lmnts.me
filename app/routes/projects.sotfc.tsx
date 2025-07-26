@@ -12,7 +12,7 @@ export const meta: MetaFunction = () => {
 
 export default function SotfcProject() {
   const project = getProjectByRoute('sotfc');
-  console.log(project);
+
   if (!project) {
     return <div>Project not found</div>;
   }

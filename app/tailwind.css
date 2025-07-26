@@ -1,6 +1,17 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@layer tailwind-base, primereact, tailwind-utilities;
+@import 'primereact/resources/themes/lara-dark-green/theme.css' layer(primereact);
+
+/* Import custom component styles */
+@import './styles/terminal-button.css';
+
+@layer tailwind-base {
+  @tailwind base;
+}
+
+@layer tailwind-utilities {
+  @tailwind components;
+  @tailwind utilities;
+}
 
 html,
 body {
@@ -9,4 +20,45 @@ body {
   @media (prefers-color-scheme: dark) {
     color-scheme: dark;
   }
+}
+
+/* Custom animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom scrollbar styles */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thumb-green-400\/30::-webkit-scrollbar-thumb {
+  background-color: rgba(74, 222, 128, 0.3);
+  border-radius: 3px;
+}
+
+.scrollbar-thumb-green-400\/30::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(74, 222, 128, 0.5);
+}
+
+/* Custom PrimeReact tooltip styles */
+.p-tooltip {
+  font-size: 0.75rem !important;
+  padding: 0.25rem 0.5rem !important;
+}
+
+.p-tooltip .p-tooltip-text {
+  font-size: 0.75rem !important;
+  padding: 0.25rem 0.5rem !important;
 }

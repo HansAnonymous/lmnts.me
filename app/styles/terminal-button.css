@@ -1,0 +1,100 @@
+/* Terminal Button Custom Classes */
+.terminal-button {
+  @apply border transition-all duration-500 select-none relative;
+}
+
+.terminal-button--green {
+  @apply border-green-400/30 text-green-400 hover:bg-green-950/10 hover:border-green-400/50;
+}
+
+.terminal-button--blue {
+  @apply border-blue-400/30 text-blue-400 hover:bg-blue-950/10 hover:border-blue-400/50;
+}
+
+.terminal-button--yellow {
+  @apply border-yellow-400/30 text-yellow-400 hover:bg-yellow-950/10 hover:border-yellow-400/50;
+}
+
+.terminal-button--sm {
+  @apply px-3 py-1 text-sm;
+}
+
+.terminal-button--md {
+  @apply px-4 py-2 text-sm;
+}
+
+.terminal-button--lg {
+  @apply p-4;
+}
+
+.terminal-button--static {
+    @apply relative overflow-hidden;
+}
+
+.terminal-button--static:not(.terminal-button--disabled)::before {
+    content: '';
+    @apply absolute inset-0 opacity-0 transition-opacity duration-300 ease-in-out;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 250 250' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='6.34' numOctaves='6' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    background-size: cover;
+    background-repeat: no-repeat;
+    pointer-events: none;
+}
+
+.terminal-button--static:not(.terminal-button--disabled):hover::before {
+    @apply opacity-30;
+}
+
+/* Disabled state styles */
+.terminal-button:not(.terminal-button--disabled) {
+  @apply cursor-pointer;
+}
+
+.terminal-button--disabled {
+  @apply opacity-60 cursor-text filter grayscale brightness-75;
+}
+
+.terminal-button--disabled::before {
+  content: '';
+  @apply absolute inset-0 opacity-30 transition-opacity duration-300 ease-in-out pointer-events-none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 250 250' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='6.34' numOctaves='6' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  background-size: cover;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+/* Combined classes for easier use */
+.terminal-button-green-sm {
+  @apply terminal-button terminal-button--green terminal-button--sm terminal-button--static;
+}
+
+.terminal-button-green-md {
+  @apply terminal-button terminal-button--green terminal-button--md terminal-button--static;
+}
+
+.terminal-button-green-lg {
+  @apply terminal-button terminal-button--green terminal-button--lg terminal-button--static;
+}
+
+.terminal-button-blue-sm {
+  @apply terminal-button terminal-button--blue terminal-button--sm terminal-button--static;
+}
+
+.terminal-button-blue-md {
+  @apply terminal-button terminal-button--blue terminal-button--md terminal-button--static;
+}
+
+.terminal-button-blue-lg {
+  @apply terminal-button terminal-button--blue terminal-button--lg terminal-button--static;
+}
+
+.terminal-button-yellow-sm {
+  @apply terminal-button terminal-button--yellow terminal-button--sm terminal-button--static;
+}
+
+.terminal-button-yellow-md {
+  @apply terminal-button terminal-button--yellow terminal-button--md terminal-button--static;
+}
+
+.terminal-button-yellow-lg {
+  @apply terminal-button terminal-button--yellow terminal-button--lg terminal-button--static;
+} 

@@ -38,7 +38,7 @@ export default function ProjectPage({
           
           {showFeatures && <ProjectFeatures project={project} />}
           {showChallenges && <ProjectChallenges project={project} />}
-          {showScreenshots && <ProjectScreenshots project={project} />}
+          {showScreenshots && project.screenshots.length > 0 && <ProjectScreenshots project={project} />}
           {showNavigation && <ProjectNavigation project={project} />}
           {showFooter && <ProjectFooter project={project} />}
         </div>

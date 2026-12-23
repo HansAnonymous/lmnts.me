@@ -127,11 +127,13 @@ export default function ProjectCard({ project, variant = 'compact' }: ProjectCar
               📄 View Full Details
             </div>
           </TerminalButton>
-          <TerminalButton to={project.links.live} variant='blue' size='sm'>
-            <div className="text-blue-400">
-              🌐 Live Demo
-            </div>
-          </TerminalButton>
+          {project.links.live && (
+            <TerminalButton to={project.links.live} variant='blue' size='sm'>
+              <div className="text-blue-400">
+                🌐 Live Demo
+              </div>
+            </TerminalButton>
+          )}
           {project.links.github && (
             <TerminalButton to={project.links.github} variant='blue' size='sm'>
               <div className="text-gray-400">

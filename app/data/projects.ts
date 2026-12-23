@@ -73,7 +73,7 @@ export const projects: Project[] = [
     longDescription: "Brain Space is a canvas for thinking in connected notes. Workspaces hold spaces full of notes, checklists, tables, code, and reusable objects that reference each other, all stored locally in your browser and fully usable offline. There is no built-in backend, no accounts, no analytics, and no cloud storage. When you want your work somewhere else, you move it yourself: export it, sync it to your own WebDAV endpoint, share it device to device, or publish a read-only link.",
     technologies: ["Vite", "React 19", "TypeScript", "React Flow", "TipTap", "Dexie", "Dagre", "Workbox", "WebDAV", "WebRTC"],
     year: "2026",
-    status: ["🖥️ IN DEVELOPMENT"],
+    status: ["🔥 LIVE", "🖥️ IN DEVELOPMENT"],
     route: "brain-space",
     features: [
       "Multiple workspaces, each with its own spaces, library, and collections",
@@ -95,7 +95,9 @@ export const projects: Project[] = [
       "React Flow canvas with Dagre layout and minimap",
       "Typed templates with validation and single or multiple references"
     ],
-    links: {},
+    links: {
+      live: "https://notes.lmnts.tech"
+    },
     screenshots: [],
     asciiArt: `
 ██████╗ ██████╗  █████╗ ██╗███╗   ██╗   ███████╗██████╗  █████╗  ██████╗███████╗

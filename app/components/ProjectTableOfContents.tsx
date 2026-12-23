@@ -21,7 +21,7 @@ export default function ProjectTableOfContents({ project, currentPath = `~/proje
       </div>
       <div className="border border-green-400/30 p-4 bg-black/50">
         <div className="text-sm font-mono">
-          <div className="text-gray-400 mb-2">total 4</div>
+          <div className="text-gray-400 mb-2">total {project.screenshots.length > 0 ? 4 : 3}</div>
           <div className="space-y-1">
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 hover:bg-green-400/10 p-1 rounded cursor-pointer transition-colors" onClick={() => window.location.href = '/projects'}>
               <div className="grid grid-cols-[80px_140px] gap-2">
@@ -37,13 +37,15 @@ export default function ProjectTableOfContents({ project, currentPath = `~/proje
               </div>
               <span className="text-gray-400">Complete feature list ({project.features.length} items)</span>
             </div>
-            <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 hover:bg-green-400/10 p-1 rounded cursor-pointer transition-colors" onClick={() => scrollToSection('project-screenshots')}>
-              <div className="grid grid-cols-[80px_140px] gap-2">
-                <span className="text-blue-400">drwxr-xr-x</span>
-                <span className="text-green-400">📁 screenshots/</span>
+            {project.screenshots.length > 0 && (
+              <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 hover:bg-green-400/10 p-1 rounded cursor-pointer transition-colors" onClick={() => scrollToSection('project-screenshots')}>
+                <div className="grid grid-cols-[80px_140px] gap-2">
+                  <span className="text-blue-400">drwxr-xr-x</span>
+                  <span className="text-green-400">📁 screenshots/</span>
+                </div>
+                <span className="text-gray-400">Project screenshots ({project.screenshots.length} images)</span>
               </div>
-              <span className="text-gray-400">Project screenshots ({project.screenshots.length} images)</span>
-            </div>
+            )}
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 hover:bg-green-400/10 p-1 rounded cursor-pointer transition-colors" onClick={() => scrollToSection('project-challenges')}>
               <div className="grid grid-cols-[80px_140px] gap-2">
                 <span className="text-blue-400">-rw-r--r--</span>

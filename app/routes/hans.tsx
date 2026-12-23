@@ -547,7 +547,7 @@ export default function HansPortfolio() {
                 Terminal session active • Type <span className="text-blue-400">help</span> for commands
               </div>
               <div className="flex justify-center gap-4">
-                <span>© 2025 LMNTS</span>
+                <span>© {new Date().getFullYear()} LMNTS</span>
                 <span>•</span>
                 <span className="egg" data-pr-tooltip="I love you!" data-pr-position="top">143</span>
               </div>

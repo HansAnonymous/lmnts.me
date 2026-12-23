@@ -228,7 +228,7 @@ export default function ProjectsPage() {
                 Projects Directory • {sortedProjects.length} of {projects.length} projects shown
               </div>
               <div className="flex justify-center gap-4">
-                <span>© 2025 LMNTS</span>
+                <span>© {new Date().getFullYear()} LMNTS</span>
                 <span>•</span>
                 <span>Trying to make the world a better place</span>
               </div>
